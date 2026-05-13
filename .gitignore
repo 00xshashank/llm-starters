@@ -3,3 +3,9 @@ typings/
 test-trainer/
 
 test-trainer-2/
+
+.venv
+
+results
+
+mlflow.db
